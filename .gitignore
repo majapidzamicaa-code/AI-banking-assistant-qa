@@ -1,0 +1,35 @@
+# Virtual environment
+decenv/
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest
+.pytest_cache/
+
+# DeepEval
+.deepeval/
+
+# Test reports
+reports/
+allure-results/
+allure-report/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
